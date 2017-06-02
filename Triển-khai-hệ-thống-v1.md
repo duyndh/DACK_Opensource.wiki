@@ -6,6 +6,7 @@ I. Tổng quan hệ thống
 2. Các danh mục
 Trang web bán hàng có các danh mục sau để duyệt:
 - Desktop,Laptops & Notebooks, Components, Tablets, Software, Phones & PDAs, Cameras, MP3 Players.
+![Catigories](http://sv1.upsieutoc.com/2017/06/02/ScreenShot2017-06-02at10.17.02AM.png)
 3. Tìm kiếm
 Trang web cũng cung cấp công cụ tìm kiếm để khách hàng tìm kiếm sản phẩm nhanh hơn.
 4. Kết quả tìm kiếm
