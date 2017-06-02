@@ -11,7 +11,7 @@ Trang web bán hàng có các danh mục sau để duyệt:
 - Trang web cũng cung cấp công cụ tìm kiếm để khách hàng tìm kiếm sản phẩm nhanh hơn.
 ![Search](http://sv1.upsieutoc.com/2017/06/02/ScreenShot2017-06-02at10.19.56AM.png)
 4. Kết quả tìm kiếm
-Kết quả thể hiện trực quan như trên hình, khách hàng có thể chọn hiển thị kết quả tìm kiếm theo: loại sản phẩm, giá, tên, đánh giá, model,...
+- Kết quả thể hiện trực quan như trên hình, khách hàng có thể chọn hiển thị kết quả tìm kiếm theo: loại sản phẩm, giá, tên, đánh giá, model,...
 ![](http://sv1.upsieutoc.com/2017/06/02/ScreenShot2017-06-02at10.19.40AM.png)
 ![](http://sv1.upsieutoc.com/2017/06/02/ScreenShot2017-06-02at10.19.55AM.png)
 5. Trong mỗi sản phẩm được hiển thị trong kết quả tìm kiếm, sẽ có tuỳ chọn như thêm vào giỏ hàng,thêm vào mục ưa thích(wish list) và đặc biệt hơn nữa là chức năng so sánh sản phẩm này với sản phẩm khác.
