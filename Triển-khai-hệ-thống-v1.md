@@ -50,3 +50,4 @@ II. Thông tin khách hàng
 - Các chương trình khuyến mãi
 - Thông tin tài khoản
 ![](http://sv1.upsieutoc.com/2017/06/02/ScreenShot2017-06-02at11.06.02AM.png)
+![](http://sv1.upsieutoc.com/2017/06/02/18869752_728000954073121_718711341_o.png)
