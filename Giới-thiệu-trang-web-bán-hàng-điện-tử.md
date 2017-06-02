@@ -23,3 +23,9 @@ II. Thông tin khách hàng
 1. Đăng kí tài khoản
 - Khách hàng khi có nhu cầu mua hàng sẽ được khuyến nghị đăng kí 1 tài khoản để có nhiều lợi ích hơn.
 - Khi đăng kí tài khoản khách hàng sẽ được yêu cung cấp các thông tin như tên, email, địa chỉ, số điện thoại, quốc gia, khu vực, và tất nhiên là tên tài khoản và mật khẩu.
+2. Thông tin tài khoản
+- Khi đăng nhập vào trang web, khách hàng có thể xem, sửa thông tin của mình, cũng như các sản phẩm sẽ mua, đã mua, đã đổi trả, các yêu cầu giải quyết khác, và điểm thưởng.
+- Nếu khách hàng có nhu cầu đổi mật khẩu thì trong thông tin tài khoản cũng cung cấp chức năng này.
+- Nếu khách hàng quên mật khẩu thì có thể reset mật khẩu bằng cách cung cấp email.
+- Một số quyền lợi tiêu biểu của khách hàng có tài khoản: Tích luỹ điểm thưởng, viết đánh giá, thực hiện thanh toán nhanh chóng với thông tin đã cung cấp, nhận được nhiều thông tin khuyến mãi, lưu các sản phẩm khách hàng thích, xem lại lịch sử giao dịch...
+ 
