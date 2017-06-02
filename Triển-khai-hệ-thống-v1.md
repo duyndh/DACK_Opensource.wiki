@@ -8,15 +8,20 @@ Trang web bán hàng có các danh mục sau để duyệt:
 - Desktop,Laptops & Notebooks, Components, Tablets, Software, Phones & PDAs, Cameras, MP3 Players.
 ![Catigories](http://sv1.upsieutoc.com/2017/06/02/ScreenShot2017-06-02at10.17.02AM.png)
 3. Tìm kiếm
-Trang web cũng cung cấp công cụ tìm kiếm để khách hàng tìm kiếm sản phẩm nhanh hơn.
+- Trang web cũng cung cấp công cụ tìm kiếm để khách hàng tìm kiếm sản phẩm nhanh hơn.
+![Search](http://sv1.upsieutoc.com/2017/06/02/ScreenShot2017-06-02at10.19.56AM.png)
 4. Kết quả tìm kiếm
 Kết quả thể hiện trực quan như trên hình, khách hàng có thể chọn hiển thị kết quả tìm kiếm theo: loại sản phẩm, giá, tên, đánh giá, model,...
+![](http://sv1.upsieutoc.com/2017/06/02/ScreenShot2017-06-02at10.19.40AM.png)
+![](http://sv1.upsieutoc.com/2017/06/02/ScreenShot2017-06-02at10.19.55AM.png)
 5. Trong mỗi sản phẩm được hiển thị trong kết quả tìm kiếm, sẽ có tuỳ chọn như thêm vào giỏ hàng,thêm vào mục ưa thích(wish list) và đặc biệt hơn nữa là chức năng so sánh sản phẩm này với sản phẩm khác.
+![](http://sv1.upsieutoc.com/2017/06/02/ScreenShot2017-06-02at11.27.29AM.png)
 6. Khi chọn một sản phẩm để xem chi tiết, sẽ có các mục như sau:
 - Mô tả chi tiết về sản phẩm, bài viết này do người quản trị web upload sửa chữa
 - Đánh giá, đánh giá do các khách hàng khác thực hiện
 - Thông tin sơ lược của sản phẩm, như nhãn hiệu, mã sản phẩm, giá, thuế, số lượng bạn muốn mua, và các mục của mạng xã hội như facebook,twitter,pinterest,youtube.
 - Ngoài ra, sẽ có mục sản phẩm liên quan.
+![](http://sv1.upsieutoc.com/2017/06/02/ScreenShot2017-06-02at10.23.57AM.png)
 7.Giỏ hàng
 - Khách hàng có thể thực hiện mua các sản phẩm trong giỏ hàng.
 - Để thực hiện mua thì khách hàng phải cung cấp thông tin, có thể dùng tài khoản đã đăng kí để cung cấp thông tin hoặc khách hàng có thể cung cấp thông tin riêng.
