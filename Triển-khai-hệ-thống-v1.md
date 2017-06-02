@@ -51,7 +51,7 @@ II. Thông tin khách hàng
 - Thông tin tài khoản
 ![](http://sv1.upsieutoc.com/2017/06/02/ScreenShot2017-06-02at11.06.02AM.png)
 * Sơ đồ Use-Case của website:
-![](http://www.upsieutoc.com/image/qzpH5B)
+![](https://drive.google.com/open?id=0BzIHYnzKvX5RS0tRbDJjamZlZzQ)
 *** Hướng dẫn sử dụng hệ thống với người dùng : 
 + Người dùng sử dụng tài khoản và mật khẩu để đăng nhập vào account của mình ( dùng chức năng đăng kí nếu chưa có account )
 + Khách hàng có thể thêm một sản phẩm vào ("Wish List"), website sẽ gửi thông báo về địa chỉ  email người dùng khi sản phẩm đó được giảm giá.
