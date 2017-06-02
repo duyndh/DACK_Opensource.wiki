@@ -68,13 +68,18 @@ public function deleteReview($review_id){}
 + Hỗ trợ đa ngôn ngữ.
 + Chat hỗ trợ khi truy cập vào web.
 + Bảo mật thông tin khách hàng.
-*** Về phần quản lý website bán hàng.
++ Thêm sản phẩm vào danh sách mong muốn.
+
+*** Về phần quản lý website bán hàng: 
+
 + Thêm, xóa, sửa sản phẩm trong trang web, Thiết lập các thông số cho sản phẩm.
 + Thiết lập tình trạng còn hàng/ hết hàng.
 + Cảnh báo khi sản phẩm hết hàng.
 + Thêm mới, xóa, sửa thông tin khách hàng.
 + Tìm kiếm theo tên, email, điện thoại, nhóm.
-+ Thêm vào sản phẩm mong muốn.
++ Thêm các chiến dịch quản cáo.
++ Xem các báo cáo.
+
 *** Website được sử dụng thư viện mã nguồn mở Opencart, các chức năng trên được liệt kê trong folder opencart/upload/controller. Tùy vào các chức năng tương ứng mà có các hàm xử lý tương ứng được liệt kê trong các folder account,api,affiliate.
 
 *** Các thư viện được sử dụng :
