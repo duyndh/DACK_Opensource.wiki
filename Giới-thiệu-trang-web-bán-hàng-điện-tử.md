@@ -2,6 +2,7 @@ Giới thiệu trang web bán hàng điện tử
 
 I. Tổng quan hệ thống 
 1. Trang chủ(Home)
+![Home](opensource_k14/Screen Shot 2017-06-02 at 10.08.23 AM.png)
 2. Các danh mục
 Trang web bán hàng có các danh mục sau để duyệt:
 - Desktop,Laptops & Notebooks, Components, Tablets, Software, Phones & PDAs, Cameras, MP3 Players.
