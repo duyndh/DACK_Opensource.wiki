@@ -28,4 +28,14 @@ II. Thông tin khách hàng
 - Nếu khách hàng có nhu cầu đổi mật khẩu thì trong thông tin tài khoản cũng cung cấp chức năng này.
 - Nếu khách hàng quên mật khẩu thì có thể reset mật khẩu bằng cách cung cấp email.
 - Một số quyền lợi tiêu biểu của khách hàng có tài khoản: Tích luỹ điểm thưởng, viết đánh giá, thực hiện thanh toán nhanh chóng với thông tin đã cung cấp, nhận được nhiều thông tin khuyến mãi, lưu các sản phẩm khách hàng thích, xem lại lịch sử giao dịch...
- 
+3. Các danh mục khác
+- Thông tin về trang web
+- Thông tin giao hàng
+- Chính sách và điều khoản
+- Thông tin liên hệ cửa hàng
+- Chính sách đổi trả
+- Sơ đồ trang web
+- Thông tin các thương hiệu cửa hàng bán
+- Chương trình tiếp thị liên kết
+- Các chương trình khuyến mãi
+- Thông tin tài khoản
