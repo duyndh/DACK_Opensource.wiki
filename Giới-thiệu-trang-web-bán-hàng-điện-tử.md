@@ -1,6 +1,6 @@
 Giới thiệu trang web bán hàng điện tử
 
-I. Tổng quan
+I. Tổng quan hệ thống 
 1. Trang chủ(Home)
 2. Các danh mục
 Trang web bán hàng có các danh mục sau để duyệt:
@@ -15,3 +15,11 @@ Kết quả thể hiện trực quan như trên hình, khách hàng có thể ch
 - Đánh giá, đánh giá do các khách hàng khác thực hiện
 - Thông tin sơ lược của sản phẩm, như nhãn hiệu, mã sản phẩm, giá, thuế, số lượng bạn muốn mua, và các mục của mạng xã hội như facebook,twitter,pinterest,youtube.
 - Ngoài ra, sẽ có mục sản phẩm liên quan.
+7.Giỏ hàng
+- Khách hàng có thể thực hiện mua các sản phẩm trong giỏ hàng.
+- Để thực hiện mua thì khách hàng phải cung cấp thông tin, có thể dùng tài khoản đã đăng kí để cung cấp thông tin hoặc khách hàng có thể cung cấp thông tin riêng.
+- Các thông tin cần cung cấp: Thông tin sơ lược của khách hàng, địa chỉ giao hàng, phương thức giao hàng, phương thức thanh toán, và bước xác nhận thông tin thanh toán.
+II. Thông tin khách hàng
+1. Đăng kí tài khoản
+- Khách hàng khi có nhu cầu mua hàng sẽ được khuyến nghị đăng kí 1 tài khoản để có nhiều lợi ích hơn.
+- Khi đăng kí tài khoản khách hàng sẽ được yêu cung cấp các thông tin như tên, email, địa chỉ, số điện thoại, quốc gia, khu vực, và tất nhiên là tên tài khoản và mật khẩu.
