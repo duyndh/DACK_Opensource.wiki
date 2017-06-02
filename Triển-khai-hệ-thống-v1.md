@@ -50,4 +50,29 @@ II. Thông tin khách hàng
 - Các chương trình khuyến mãi
 - Thông tin tài khoản
 ![](http://sv1.upsieutoc.com/2017/06/02/ScreenShot2017-06-02at11.06.02AM.png)
+* Sơ đồ Use-Case của website:
 ![](http://sv1.upsieutoc.com/2017/06/02/18869752_728000954073121_718711341_o.png)
+*** Hướng dẫn sử dụng hệ thống với người dùng : 
++ Người dùng sử dụng tài khoản và mật khẩu để đăng nhập vào account của mình ( dùng chức năng đăng kí nếu chưa có account )
++ Khách hàng có thể thêm một sản phẩm vào ("Wish List"), website sẽ gửi thông báo về địa chỉ  email người dùng khi sản phẩm đó được giảm giá.
++ Khách hàng có thể chọn đơn vị tiền phù hợp với mình ở nút ("Currency"). Ngoài ra, khách hàng có thể chỉnh sửa ngôn ngữ phù hợp với mình ở nút ("Language").
++ Sau khi đăng nhập người dùng có thể xem các loại sản phẩm bằng cách di chuyển con trỏ hoặc đánh vào ô tìm kiếm ( Searh ) sản phẩm mà mình quan tâm. Có nhiều cách chọn để giúp người dùng có thể dễ dàng tìm sản phẩm mà mình muốn tìm. Hệ thống còn giúp người dùng so sánh một sản phẩm này với một sản phẩm khác với các tiêu chí về giá thành, năm sản xuất, nhà sản xuất và một vài các tiêu chí khác để hỗ trợ người dùng tìm được cho mình sản phẩm ưng ý nhất. Ngoài ra, website còn có các hỗ trợ viên luôn sãn sàng hỗ trợ khách hàng.
++ Khi quên mật khẩu của mình, khách hàng có thể chọn ("Forgotten Password") để lấy lại mật khẩu của mình.
++ Khi muốn mua một sản phẩm người dùng có thể bấm vào ("Add to Cart") để thêm vào giỏ hàng của mình. Khách hàng có thể chọn một hoặc nhiều sản phẩm để thanh toán cùng 1 lúc.
++ Sau khi đã mua sắm, khách hàng có thể xem lại các sản phẩm cùa mình và chọn ("Check Out") để bắt đầu thanh toán cho các sản phẩm mà mình đã mua. Khách hàng cũng có thể xóa sản phẩm khi đổi ý.
++ Tới đây, nếu khách hàng chưa đăng nhập thì bắt buộc phải đăng nhập để tiếp tục thanh toán sản phẩm. Nếu chưa có phải đăng kí và đăng nhập để tiếp tục.
++ Website hỗ trợ nhiều phương thức thanh toán, khách hàng được quyền tùy chọn phương thức thanh toán và phương thức vận chuyển phù hợp với mình.
++ Khi đã đặt hàng, khách hàng có thể xem lại cũng như theo dõi đơn hàng mà mình đã đặt với mã số tương ứng trong đơn hàng bằng cách chọn ("Shopping Cart")
++ Khi đổi ý, khách hàng có thể hủy đơn hàng đã đặt trong một khoản thời gian nhất định ( 24h ) kể từ lúc thanh toán. Nếu đã quá giờ hủy đơn hàng thì khách hàng có thể gặp hỗ trợ viên để được tư vấn.
++ Khách hàng mua nhiều sản phẩm sẽ được càng nhiều điểm thưởng, điểm thưởng này có thể đổi sang các quyền lợi mà chủ cửa hàng quyết định. Để xem điểm thưởng mà mình có khách hàng vào trang cá nhân chọn ("Reward Points").
+*** Hướng dẫn sử dụng với quản trị viên : 
++ Quản trị viên dùng tài khoản và mật khẩu của mình để đăng nhập vào trang quảng trị viên.( http://mobilefree.byethost14.com/admin/ )
++ Trang quản trị sẽ tổng hợp các thông tin như : Lượng truy cập, số hàng bán được, số hàng còn lại, lợi nhuận thu được. Khi có hàng bị hết sẽ báo đến trang quản trị viên.
++ Trang quản trị viên cho phép chỉnh sửa các mục trên trang chính tại mục ("Catalog").
++ Thêm, xóa, sửa một sản phẩm.
++ Cho phép admin search một sản phẩm để có thể dễ dàng quản lý.
++ Cho phép định dạng lại trang web tại mục ("Design")
++ Quản lý các đơn hàng của khách hàng ở mục ("Sales")
++ Quản lý các user trong website tại mục ("Customers") như tìm kiếm, xóa, sửa thông tin user trong trang web. Ngoài ra còn hỗ trợ quản lý các nhóm người dùng.
++ Trang quản lý cho phép admin mở các chiến dịch marketing ở mục ("Marketing") như thêm các phiếu giảm giá, mở đợt giảm giá hay gửi mail quảng cáo đến người dùng.
++ Ngoài ra website hỗ trợ các công cụ trong tab ("System"), dùng để chỉnh sửa các tùy biến người dùng và một số thứ hưu ích khách dành cho quản trị viên. Tab ("Report") báo cáo các thống kê dựa theo các tiêu chí như : Lượng bán hàng, sản phẩm, khách hàng, marketing.
